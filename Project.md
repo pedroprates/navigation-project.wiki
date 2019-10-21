@@ -1,4 +1,0 @@
-This is the first project from the [Deep Reinforcement Learning Nanodegree](https://www.udacity.com/course/deep-reinforcement-learning-nanodegree--nd893) from Udacity. The project consists on training a [Deep Q-Learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf) network, using state-of-the-art techniques such as [Experience Replay](https://arxiv.org/abs/1511.05952), [Double Q-Learning](https://arxiv.org/abs/1509.06461) and others. 
-
-The **DQN** algorithm will run through an *Unity Environment* and will be trained to maximize future expected reward. So it's going to learn to explore and collect bananas, from a square-world, with a simple reward system: **+1** if a *yellow* banana is picked and **-1** if it picks a *blue* one. Therefore the **DQN** algorithm will learn to pick *yellow* bananas while avoiding the *blue* ones. 
-
