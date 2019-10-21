@@ -2,3 +2,14 @@ This is the first project from the [Deep Reinforcement Learning Nanodegree](http
 
 The **DQN** algorithm will run through an *Unity Environment* and will be trained to maximize future expected reward. So it's going to learn to explore and collect bananas, from a square-world, with a simple reward system: **+1** if a *yellow* banana is picked and **-1** if it picks a *blue* one. Therefore the **DQN** algorithm will learn to pick *yellow* bananas while avoiding the *blue* ones. 
 
+## Environment
+
+### Unity Environment
+
+The first step to replicate this project is to download the *Unity Environment* that the **Deep Q-Learning Network** must be trained on. You can select the specific download for your OS:
+
+* [Linux Environment](https://s3-us-west-1.amazonaws.com/udacity-drlnd/P1/Banana/Banana_Linux.zip)
+* [Mac OS X Environment](https://s3-us-west-1.amazonaws.com/udacity-drlnd/P1/Banana/Banana.app.zip)
+* [Windows 32-bit Environment](https://s3-us-west-1.amazonaws.com/udacity-drlnd/P1/Banana/Banana_Windows_x86.zip)
+* [Windows 64-bit Environment](https://s3-us-west-1.amazonaws.com/udacity-drlnd/P1/Banana/Banana_Windows_x86_64.zip)
+
