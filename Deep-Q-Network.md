@@ -1,0 +1,2 @@
+This project has been developed based on the [original DQN paper](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf). We have implemented both the *experience replay* and *iterative update*, but it does not run on raw pixels, as the paper's does, instead the state is based on the values that the *environment* returns (a 37 shaped vector), which has allowed us to train a MLP (Multi-Layer Perceptron) on **CPU** with reasonable time. 
+
